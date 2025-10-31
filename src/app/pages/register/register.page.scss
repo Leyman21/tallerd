@@ -1,0 +1,60 @@
+ion-content {
+  --background: #f2f2f2; /* Fondo general suave */
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  height: 100%;
+  padding: 2rem 1rem;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 360px;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+
+  margin-top: 10rem;
+  margin-left: 1.5rem;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #000;
+}
+
+.input-item {
+  --background: #ffffff;
+  --color: #000000;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  --border-color: #ccc;
+}
+
+ion-label {
+  color: #000000 !important;
+}
+
+ion-input {
+  color: #000000;
+}
+
+.register-btn {
+  --background: #3880ff;
+  --color: #ffffff;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+  color: #000000;
+
+  a {
+    color: #3880ff;
+    text-decoration: none;
+  }
+}
